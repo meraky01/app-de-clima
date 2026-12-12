@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App de clima</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>🌦️ App de clima</h1>
+      <button id="unit" class="ghost" title="Alternar unidade">°C / °F</button>
+    </header>
+
+    <form id="search-form" class="search">
+      <input id="search-input" type="search" placeholder="Busque uma cidade, ex.: Curitiba" autocomplete="off" required>
+      <button type="submit">Buscar</button>
+      <button id="locate" type="button" class="ghost" title="Usar minha localização">📍</button>
+    </form>
+    <ul id="results" class="results"></ul>
+    <div id="favorites" class="favorites"></div>
+
+    <p id="status" class="status">Busque uma cidade pra ver o clima ao vivo.</p>
+
+    <section id="weather" class="weather hidden">
+      <div class="hero">
+        <div>
+          <h2 id="city"></h2>
+          <p id="condition" class="condition"></p>
+          <p id="minmax" class="minmax"></p>
+        </div>
+        <div class="hero-right">
+          <div id="icon" class="icon">☀️</div>
+          <div id="temp" class="temp">--°</div>
+          <button id="favorite" class="ghost">☆ Favoritar</button>
+        </div>
+      </div>
+
+      <h3>Próximas 24 horas</h3>
+      <div id="hourly" class="hourly"></div>
+
+      <h3>Próximos 7 dias</h3>
+      <div id="daily" class="daily"></div>
+
+      <h3>Detalhes</h3>
+      <div id="details" class="details"></div>
+    </section>
+
+    <footer>Dados ao vivo da <a href="https://open-meteo.com" target="_blank" rel="noreferrer">Open-Meteo</a>, API gratuita e sem chave.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
