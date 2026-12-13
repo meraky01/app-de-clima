@@ -3,6 +3,8 @@
 App de clima em HTML, CSS e JavaScript puro, consumindo a API gratuita
 [Open-Meteo](https://open-meteo.com) — sem chave e sem cadastro.
 
+▶️ **Use agora:** https://app-de-clima-eight.vercel.app
+
 ## Como usar
 
 Abra o arquivo `index.html` no navegador. Não precisa instalar nada.
